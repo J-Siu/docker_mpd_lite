@@ -5,7 +5,7 @@
 ARG PKG="mpd_lite"
 ARG PKG_BASE="mpd"
 ARG USR="https://github.com/J-Siu"
-ARG VER="0.24.20"
+ARG VER="0.25.1"
 
 FROM alpine:edge AS base
 
@@ -72,7 +72,6 @@ RUN meson setup . output/release \
 -Dlocal_socket=false \
 -Dmad=disabled \
 -Dmikmod=disabled \
--Dmms=disabled \
 -Dmodplug=disabled \
 -Dmpcdec=disabled \
 -Dmpg123=disabled \
