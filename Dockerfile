@@ -5,7 +5,7 @@
 ARG PKG="mpd_lite"
 ARG PKG_BASE="mpd"
 ARG USR="https://github.com/J-Siu"
-ARG VER="0.25.1"
+ARG VER="0.25.2"
 
 FROM alpine:edge AS base
 
