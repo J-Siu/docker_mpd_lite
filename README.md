@@ -23,19 +23,19 @@ Custom compile of MPD which trim down all functions except audio playing.
 Only following MPD build options are enabled in Dockerfile:
 
 ```sh
-30:-Dalsa=enabled \
-37:-Dcue=true \
-40:-Ddatabase=true \
-44:-Depoll=true \
-45:-Deventfd=true \
-48:-Dffmpeg=enabled \
-49:-Dfifo=true \
-57:-Dinotify=true \
-58:-Dipv6=enabled \
-77:-Dpipe=true \
-84:-Dsignalfd=true \
-91:-Dsqlite=enabled \
-94:-Dtcp=true \
+38:-Dalsa=enabled \
+45:-Dcue=true \
+48:-Ddatabase=true \
+52:-Depoll=true \
+53:-Deventfd=true \
+56:-Dffmpeg=enabled \
+57:-Dfifo=true \
+65:-Dinotify=true \
+66:-Dipv6=enabled \
+84:-Dpipe=true \
+91:-Dsignalfd=true \
+98:-Dsqlite=enabled \
+101:-Dtcp=true \
 ```
 
 All other options are explicitly set to false or disabled.
